@@ -1,0 +1,103 @@
+.navbar {
+  background: #c0392b;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-brand i {
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: rgba(255,255,255,0.9);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.nav-links li a:hover {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.nav-links .btn-outline {
+  border-color: rgba(255,255,255,0.7);
+  color: #fff;
+  padding: 7px 16px;
+}
+
+.nav-links .btn-outline:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.nav-links .btn-primary {
+  background: #fff;
+  color: #c0392b;
+}
+
+.nav-links .btn-primary:hover {
+  background: #f8f8f8;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle { display: block; }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #c0392b;
+    padding: 16px;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .nav-links li { width: 100%; }
+
+  .nav-links li a {
+    display: block;
+    padding: 10px 14px;
+  }
+}

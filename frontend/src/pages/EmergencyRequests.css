@@ -1,0 +1,85 @@
+.emergency-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.emergency-actions h3 {
+  font-size: 16px;
+  color: #7f8c8d;
+}
+
+.request-form-card h3 {
+  color: #2c3e50;
+}
+
+.request-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+}
+
+.requests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.request-card.urgent {
+  border-left: 4px solid #e74c3c;
+}
+
+.request-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.blood-badge {
+  font-size: 22px;
+  font-weight: 800;
+  color: #c0392b;
+  background: #fadbd8;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.request-info h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.request-info p {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.request-info p i {
+  color: #c0392b;
+  width: 14px;
+}
+
+.contact-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .request-form { grid-template-columns: 1fr; }
+  .emergency-actions { flex-direction: column; gap: 12px; align-items: flex-start; }
+}
